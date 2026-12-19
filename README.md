@@ -1,0 +1,2 @@
+# namaztakipp
+sevgilim için
